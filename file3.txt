@@ -1,1 +1,2 @@
-print(welcome presidency university)
+print(eng.college)
+
